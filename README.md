@@ -72,9 +72,6 @@ Use Google Apps Script to log and report task data in a Google Sheet.
   - Email the list to: **john@contractorsischool.com**
   - Mark them as “emailed” or archive them into a new sheet/tab
 
-**💡 Bonus:**
-- Use `UrlFetchApp` to **pull tasks from your Laravel API**
-- Add row-level statuses like **Pending**, **Emailed**, **Failed to Email**
 
 ---
 
@@ -110,5 +107,6 @@ Use Google Apps Script to log and report task data in a Google Sheet.
 
 
 ---
+
 
 
