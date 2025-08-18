@@ -6,7 +6,7 @@ This challenge is designed to test your real-world programming skills using one 
 
 You are required to complete **at least one** of the following:
 
-- **Option 1 (React Native)** – UI and local/persistent task tracking  
+- **Option 1 (React Native or React)** – UI and local/persistent task tracking  
 - **Option 2 (Laravel)** – Task tracking API backend  
 
 If you complete **both Option 1 and Option 2**, you may attempt the optional **Option 3 (Apps Script)** integration.
@@ -107,6 +107,7 @@ Use Google Apps Script to log and report task data in a Google Sheet.
 
 
 ---
+
 
 
 
